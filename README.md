@@ -33,6 +33,16 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=makkichan947&theme=github-compact" />
 </p>
 
+### GitHub Clicks
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=makkichan947&theme=radical&hide_border=true" height="160" />
+</p>
+
+### Profile Summary Cards
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=makkichan947&theme=radical" />
+</p>
+
 ---
 
 ## 🎨 Tech Stack
